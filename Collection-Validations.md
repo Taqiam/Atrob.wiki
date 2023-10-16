@@ -1,4 +1,3 @@
-# Collection Validations
 ## Max Collection Items
 
 Checks the maximum number of members a set can have
