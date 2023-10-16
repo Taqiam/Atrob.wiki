@@ -1,5 +1,3 @@
-# File Validations
-
 ## File Required
 
 Checks that the file is imported and that the imported file is not an empty file (0 bytes).
